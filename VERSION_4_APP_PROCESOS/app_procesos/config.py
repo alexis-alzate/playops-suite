@@ -4,7 +4,7 @@ import sys
 
 APP_NAME = "Procesos AM"
 APP_TITLE = "PlayOps Suite - Playtech Help Desk"
-APP_VERSION = "14.4.13"
+APP_VERSION = "14.4.14"
 
 if getattr(sys, "frozen", False):
     BASE_DIR = Path(sys.executable).resolve().parent

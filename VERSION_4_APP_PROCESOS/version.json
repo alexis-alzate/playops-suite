@@ -1,6 +1,6 @@
 {
-  "version": "14.4.13",
-  "fecha": "2026-11-26",
+  "version": "14.4.14",
+  "fecha": "2026-12-14",
   "instalador": "INSTALADOR_PROCESOS_AM_V2.exe",
-  "mensaje": "PlayOps Suite 14.4.13: actualizacion automatica sin asistente y correccion del error python312.dll."
+  "mensaje": "PlayOps Suite 14.4.14: clientes migrados a listo24clientes dejan de reportarse como NOK en los servidores anteriores."
 }

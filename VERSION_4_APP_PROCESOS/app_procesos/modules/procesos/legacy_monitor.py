@@ -57,6 +57,24 @@ CLIENTES_MIGRADOS_AWS = {
     ("server 21", "dongaston"),
 }
 
+# Clientes migrados a listo24clientes que todavía pueden aparecer en la página
+# histórica de su servidor anterior. Se ignoran únicamente en el origen; en
+# listo24clientes continúan validándose normalmente para no ocultar fallas reales.
+CLIENTES_MIGRADOS_LISTO24 = {
+    ("server 16", "sofia"),
+    ("server 17", "inversionesrecife"),
+    ("server 17", "laplenitud"),
+    ("server 17", "inversionecuador2"),
+    ("server 18", "controlservis"),
+    ("server 18", "creditosmaximiliano"),
+    ("server 18", "pechito"),
+    ("server 19", "creditoshenao"),
+    ("server 21", "inversionescarvajal"),
+    ("server 21", "rofer"),
+    ("server 21", "ventascomerciales"),
+    ("server 22", "barquilloecuador"),
+}
+
 PALABRAS_ALERTA = ("sin va", "sin es", "sin po", "sin so")
 DESCRIPCIONES_ALERTA = {
     "sin va": "Sin vales",
@@ -173,6 +191,9 @@ def detectar_alertas(html_content, servidor):
         cliente = normalizar(celdas[1].get_text(strip=True))
 
         if (normalizar(servidor), cliente) in CLIENTES_MIGRADOS_AWS:
+            continue
+
+        if (normalizar(servidor), cliente) in CLIENTES_MIGRADOS_LISTO24:
             continue
 
         proceso_original = celdas[2].get_text(" ", strip=True)
