@@ -73,6 +73,21 @@ CLIENTES_MIGRADOS_LISTO24 = {
     ("server 21", "rofer"),
     ("server 21", "ventascomerciales"),
     ("server 22", "barquilloecuador"),
+    ("server 11", "credimuebles"),
+    ("server 11", "inversionescastano"),
+    ("server 12", "inversionescristian"),
+    ("server 13", "realito"),
+    ("server 15", "inversiones"),
+    ("server 16", "credirapido"),
+    ("server 24", "inversionesrocky"),
+    ("server 24", "prestatorres"),
+    ("server 26", "inversionesguadalupe"),
+    ("server 26", "pacienciayfee"),
+    ("server 26", "saudielvillada"),
+    ("server 27", "brendaespinoza"),
+    ("server 27", "finanzasmario"),
+    ("server 27", "inversionesfran"),
+    ("server 28", "mao"),
 }
 
 PALABRAS_ALERTA = ("sin va", "sin es", "sin po", "sin so")
