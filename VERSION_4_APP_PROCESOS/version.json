@@ -1,6 +1,6 @@
 {
-  "version": "14.4.15",
+  "version": "14.4.16",
   "fecha": "2026-12-15",
   "instalador": "INSTALADOR_PROCESOS_AM_V2.exe",
-  "mensaje": "PlayOps Suite 14.4.15: mas clientes migrados a listo24clientes dejan de reportarse como NOK en los servidores anteriores."
+  "mensaje": "PlayOps Suite 14.4.16: mas clientes migrados a listo24clientes dejan de reportarse como NOK en los servidores anteriores."
 }

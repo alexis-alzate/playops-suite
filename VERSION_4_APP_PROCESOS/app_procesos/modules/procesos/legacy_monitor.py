@@ -88,6 +88,7 @@ CLIENTES_MIGRADOS_LISTO24 = {
     ("server 27", "finanzasmario"),
     ("server 27", "inversionesfran"),
     ("server 28", "mao"),
+    ("server 15", "inversionesmauro"),
 }
 
 PALABRAS_ALERTA = ("sin va", "sin es", "sin po", "sin so")
